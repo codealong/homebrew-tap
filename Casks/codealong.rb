@@ -1,8 +1,8 @@
 # Moved to each new release by codealong/codealong's homebrew.yml once the release is published:
 # the version and the disk image's checksum, nothing else. Change the rest here.
 cask "codealong" do
-  version "0.45.0"
-  sha256 "2b4eb988f1700c49fdce7a840999a1cd1466774ee1f17c2e1961064eabf21361"
+  version "0.46.0"
+  sha256 "5b4e1fee2456a89828f3222576953cf0cb20829e5a069a57e26ea88108e47532"
 
   url "https://github.com/codealong/codealong/releases/download/v#{version}/Codealong_#{version}_universal.dmg"
   name "Codealong"
